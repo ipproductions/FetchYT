@@ -19,7 +19,7 @@ chrome.contextMenus.onClicked.addListener((info, tab) => {
     fetch(apiUrl)
       .then(response => response.json())
       .then(data => {
-        const result = `🎵 Title: ${data.title}\n👤 Author: ${data.author_name}`;
+        const result = `🎵 Title: ${data.title}\n👤 Author: ${data.author_name}\nTEST`;
         copyToClipboard(tab.id, result);
         // showAlert(tab.id, "✅ YouTube info copied to clipboard!"); // <- disabled modal
       })
